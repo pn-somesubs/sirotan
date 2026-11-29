@@ -1,0 +1,31 @@
+[Script Info]
+Title: pn-SomeSubs - Sirotan
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 1080
+YCbCr Matrix: TV.709
+LayoutResX: 1920
+LayoutResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,83,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,-1,-1,0,0,100,100,0,0,1,3,1,2,60,60,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.88,0:00:03.42,Default,,0,0,0,, Sirotan
+Dialogue: 0,0:00:00.00,0:00:05.00,Default,,0,0,0,,{\fs50\an7\fe162\b\fad(400,400)\bord2\blur5\shad\4c&H000000&\4a&HFF&\fnSweetest Cat Ever}\N{\pos(20,-2)}{\c&HFFFF00&}{\4c&H8485E4&}SomeSub ekip arkadaşı arıyor!\N{\pos(60,63)}{\c&HFFFFFF&}Çevirmen:{\c&HFFFF00&} Mitos\N{\pos(60,111)}{\c&HFFFFFF&}Encode:{\c&HFFFF00&} Velnoxy\N{\pos(60,111)}{\c&HFFFFFF&}Redaktör:{\c&HFFFF00&} Balotelli \N{\c&HFFFFFF&}Discord:{\c&HFFFF00&} discord.gg/somesub
+Dialogue: 0,0:00:09.12,0:00:11.60,Default,,0,0,0,,Heeey! Sirotan.
+Dialogue: 0,0:00:11.60,0:00:13.76,Default,,0,0,0,,Güzel bir şey buldum.
+Dialogue: 0,0:00:15.73,0:00:19.22,Default,,0,0,0,,Vay, Yumuşacık ve çok lezzetli duruyor.
+Dialogue: 0,0:00:21.00,0:00:26.01,Default,,0,0,0,,Beyaz ve Yumuşacık...  etli çörek \Ntıpkı senin gibi.
+Dialogue: 0,0:00:26.44,0:00:28.64,Default,,0,0,0,,Öyle mi dersin?
+Dialogue: 0,0:00:28.88,0:00:32.86,Default,,0,0,0,,Sıcacık olmanda etli çöreğe benziyor.
+Dialogue: 0,0:00:35.64,0:00:37.44,Default,,0,0,0,,Al, yarı yarıya bölüşelim.
+Dialogue: 0,0:00:38.02,0:00:39.22,Default,,0,0,0,,Cidden mi?
+Dialogue: 0,0:00:39.52,0:00:41.52,Default,,0,0,0,,Eline sağlık.
+Dialogue: 0,0:00:45.80,0:00:48.66,Default,,0,0,0,,{\an8}{\fs68}ÇN: Iscacık: Karadenizde böyle diyolar abi somesub gelin.
+Dialogue: 0,0:00:45.80,0:00:48.66,Default,,0,0,0,,Kalbim bile ıscacık oldu.
+Dialogue: 0,0:00:51.91,0:00:56.39,Default,,0,0,0,,Mutluluk paylaşılmış bir etli çörek gibi.
