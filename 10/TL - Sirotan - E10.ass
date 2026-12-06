@@ -1,0 +1,40 @@
+[Script Info]
+Title: pn-SomeSubs - Sirotan
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 1080
+YCbCr Matrix: TV.709
+LayoutResX: 1920
+LayoutResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,64,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,-1,0,0,100,100,0,0,1,3,1,2,80,80,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:05.00,Default,,0,0,0,,{\fs50\an7\fe162\b\fad(400,400)\bord2\blur5\shad\4c&H000000&\4a&HFF&\fnSweetest Cat Ever}\N{\pos(20,-2)}{\c&HFFFF00&}{\4c&H8485E4&}SomeSub ekip arkadaşı arıyor!\N{\pos(60,63)}{\c&HFFFFFF&}Çevirmen:{\c&HFFFF00&} Mitos\N{\pos(60,111)}{\c&HFFFFFF&}Encode:{\c&HFFFF00&} Velnoxy\N{\pos(60,111)}{\c&HFFFFFF&}Redaktör:{\c&HFFFF00&} Mitos\N{\c&HFFFFFF&}Discord:{\c&HFFFF00&} discord.gg/somesub
+Dialogue: 0,0:00:07.99,0:00:09.50,Default,,0,0,0,,Sirotan.
+Dialogue: 0,0:00:09.50,0:00:15.12,Default,,0,0,0,,Bugün hep beraber dönüşüp gitmek istediğim bir yer var.
+Dialogue: 0,0:00:15.42,0:00:16.90,Default,,0,0,0,,Nereye?
+Dialogue: 0,0:00:17.25,0:00:19.32,Default,,0,0,0,,İşte oraya.
+Dialogue: 0,0:00:25.06,0:00:27.92,Default,,0,0,0,,Yoksa bu.
+Dialogue: 0,0:00:32.44,0:00:34.26,Default,,0,0,0,,Büyüdü.
+Dialogue: 0,0:00:34.74,0:00:37.30,Default,,0,0,0,,Ben de sulayacağım.
+Dialogue: 0,0:00:41.04,0:00:42.36,Default,,0,0,0,,Kocaman oldu!
+Dialogue: 0,0:00:42.70,0:00:45.61,Default,,0,0,0,,Hep birlikte uçuralım.
+Dialogue: 0,0:00:45.86,0:00:47.40,Default,,0,0,0,,Bir, iki, üç!
+Dialogue: 0,0:00:50.48,0:00:54.03,Default,,0,0,0,,Yolun açık olsun!
+Dialogue: 0,0:00:54.03,0:00:58.02,Default,,0,0,0,,{\an8}ÇN:kimochinee demedi sirotan yakışmadı
+Dialogue: 0,0:00:54.03,0:00:57.82,Default,,0,0,0,,Acaba yarın nasıl bir bulut olacak?
+Dialogue: 0,0:00:57.82,0:01:30.00,Default,,0,0,0,,{\an7\pos(0,0)\fscx100\fscy100\bord0\shad0\c&HEEC6FC&\blur8\p1}m 118 96 l 206 96 206 136 118 136 m 118 154 l 396 154 396 312 118 312 m 474 94 l 748 94 748 976 474 976 m 792 94 l 1088 94 1088 946 792 946 m 1142 94 l 1440 94 1440 736 1142 736 m 1498 94 l 1826 94 1826 966 1498 966
+Dialogue: 1,0:00:57.82,0:01:30.00,Default,,0,0,0,,{\an7\pos(126,102)\q2\fnArial\b1\i0\bord2\shad0\3c&HFFFFFF&}{\fs28\c&HC86EF0&}Mitos\N{\fs30}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs12}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs10}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs12}\h\N{\fs28\c&H6E3C32&}Mitos
+Dialogue: 1,0:00:57.82,0:01:30.00,Default,,0,0,0,,{\an7\pos(270,160)\q2\fnArial\b1\i0\bord2\shad0\3c&HFFFFFF&}{\fs28\c&H6E3C32&}Mitos\N{\fs12}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs10}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs12}\h\N{\fs28\c&H6E3C32&}Mitos
+Dialogue: 1,0:00:57.82,0:01:30.00,Default,,0,0,0,,{\an7\pos(482,98)\q2\fnArial\b1\i0\bord2\shad0\3c&HFFFFFF&}{\fs28\c&HC86EF0&}Mitos\N{\fs4}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs30}\h\N{\fs28\c&HC86EF0&}Mitos\N{\fs4}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs30}\h\N{\fs28\c&HC86EF0&}Mitos\N{\fs4}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs30}\h\N{\fs28\c&HC86EF0&}Mitos\N{\fs4}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs30}\h\N{\fs28\c&HC86EF0&}Mitos\N{\fs4}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs30}\h\N{\fs28\c&HC86EF0&}Mitos\N{\fs4}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs30}\h\N{\fs28\c&HC86EF0&}Mitos\N{\fs4}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs30}\h\N{\fs28\c&HC86EF0&}Mitos\N{\fs4}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs30}\h\N{\fs28\c&HC86EF0&}Mitos\N{\fs4}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs30}\h\N{\fs28\c&HC86EF0&}Mitos\N{\fs4}\h\N{\fs28\c&H6E3C32&}Mitos
+Dialogue: 1,0:00:57.82,0:01:30.00,Default,,0,0,0,,{\an7\pos(626,760)\q2\fnArial\b1\i0\bord2\shad0\3c&HFFFFFF&}{\fs28\c&H6E3C32&}Mitos
+Dialogue: 1,0:00:57.82,0:01:30.00,Default,,0,0,0,,{\an7\pos(628,850)\q2\fnArial\b1\i0\bord2\shad0\3c&HFFFFFF&}{\fs28\c&H6E3C32&}Mitos
+Dialogue: 1,0:00:57.82,0:01:30.00,Default,,0,0,0,,{\an7\pos(800,98)\q2\fnArial\b1\i0\bord2\shad0\3c&HFFFFFF&}{\fs28\c&HC86EF0&}Mitos\N{\fs4}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs30}\h\N{\fs28\c&HC86EF0&}Mitos\N{\fs4}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs30}\h\N{\fs28\c&HC86EF0&}Mitos\N{\fs4}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs16}\h\N{\fs28\c&HC86EF0&}Mitos\N{\fs2}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs16}\h\N{\fs28\c&HC86EF0&}Mitos\N{\fs4}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs16}\h\N{\fs28\c&HC86EF0&}Mitos\N{\fs2}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs32}\h\N{\fs28\c&HC86EF0&}Mitos\N{\fs2}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs2}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs16}\h\N{\fs28\c&HC86EF0&}Mitos\N{\fs4}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs30}\h\N{\fs28\c&HC86EF0&}Mitos\N{\fs4}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs30}\h\N{\fs28\c&HC86EF0&}Mitos\N{\fs4}\h\N{\fs28\c&H6E3C32&}Mitos
+Dialogue: 1,0:00:57.82,0:01:30.00,Default,,0,0,0,,{\an7\pos(1150,98)\q2\fnArial\b1\i0\bord2\shad0\3c&HFFFFFF&}{\fs28\c&HC86EF0&}Mitos\N{\fs4}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs2}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs2}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs2}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs2}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs32}\h\N{\fs28\c&HC86EF0&}Mitos\N{\fs2}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs2}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs2}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs32}\h\N{\fs28\c&HC86EF0&}Mitos\N{\fs2}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs2}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs2}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs30}\h\N{\fs28\c&HC86EF0&}Mitos\N{\fs4}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs2}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs2}\h\N{\fs28\c&H6E3C32&}Mitos
+Dialogue: 1,0:00:57.82,0:01:30.00,Default,,0,0,0,,{\an7\pos(1506,98)\q2\fnArial\b1\i0\bord2\shad0\3c&HFFFFFF&}{\fs28\c&HC86EF0&}Mitos\N{\fs4}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs30}\h\N{\fs28\c&HC86EF0&}Mitos\N{\fs4}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs2}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs32}\h\N{\fs28\c&HC86EF0&}Mitos\N{\fs2}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs32}\h\N{\fs28\c&HC86EF0&}Mitos\N{\fs2}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs2}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs2}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs2}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs2}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs32}\h\N{\fs28\c&HC86EF0&}Mitos\N{\fs2}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs2}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs2}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs32}\h\N{\fs28\c&HC86EF0&}Mitos\N{\fs2}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs2}\h\N{\fs28\c&H6E3C32&}Mitos\N{\fs52}\h\N{\fs28\c&HC86EF0&}Mitos\N{\fs2}\h\N{\fs28\c&H6E3C32&}Mitos
