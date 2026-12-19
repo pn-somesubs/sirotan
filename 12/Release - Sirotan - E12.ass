@@ -1,0 +1,226 @@
+[Script Info]
+Title: pn-SomeSubs - Sirotan
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 1080
+YCbCr Matrix: TV.709
+LayoutResX: 1920
+LayoutResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,64,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,3,1,2,60,60,50,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.13,0:00:06.13,Default,,0,0,0,,{\fs70\an7\fe162\b1\fad(400,400)\bord2\blur5\shad0\4c&H000000&\4a&HFF&\fnSweetest Cat Ever}\N{\pos(20,-2)\c&HFFFF00&\4c&H8485E4&}SomeSub ekip arkadaşı arıyor!\N{\c&HFFFFFF&}Çevirmen:{\c&HFFFF00&} Mitos\N{\c&HFFFFFF&}Encode:{\c&HFFFF00&} Velnoxy\N{\c&HFFFFFF&}Redaktör:{\c&HFFFF00&} Mitos\N{\c&HFFFFFF&}Discord:{\c&HFFFF00&} discord.gg/somesub
+Dialogue: 9,0:00:01.77,0:00:03.13,Default,,0,0,0,,Sirotan
+Dialogue: 9,0:00:04.49,0:00:05.67,Default,,0,0,0,,Vardık!
+Dialogue: 9,0:00:05.68,0:00:08.54,Default,,0,0,0,,Burası Santa köyü!
+Dialogue: 9,0:00:10.01,0:00:15.18,Default,,0,0,0,,Vayy, bir sürü Noel baba varmış.
+Dialogue: 9,0:00:16.28,0:00:18.85,Default,,0,0,0,,Gerçeğiyle tanışmak istiyorum.
+Dialogue: 9,0:00:19.20,0:00:20.02,Default,,0,0,0,,Ohaa! Hey!
+Dialogue: 9,0:00:20.02,0:00:22.02,Default,,0,0,0,,Sen de acele edip bin!
+Dialogue: 9,0:00:24.53,0:00:30.80,Default,,0,0,0,,Yoksa ben Noel Baba'mıyım.
+Dialogue: 9,0:00:31.70,0:00:33.94,Default,,0,0,0,,Sirotan!
+Dialogue: 9,0:00:36.31,0:00:38.04,Default,,0,0,0,,Hm?
+Dialogue: 9,0:00:48.64,0:00:52.24,Default,,0,0,0,,Karlı Noel dedikleri bu mu yoksa?
+Dialogue: 9,0:00:52.89,0:00:55.85,Default,,0,0,0,,Öyle olduğunu sanmıyorum.
+Dialogue: 9,0:00:56.06,0:00:58.23,Default,,0,0,0,,İyi Noeller
+Dialogue: 9,0:00:58.23,0:01:01.23,Default,,0,0,0,,
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(120,94)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 140 0 140 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(120,152)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 140 0 140 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(120,190)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 140 0 140 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(120,229)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 140 0 140 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(120,268)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 140 0 140 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(120,307)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 140 0 140 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(262,152)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 140 0 140 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(262,190)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 140 0 140 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(262,229)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 140 0 140 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(262,268)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 140 0 140 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(262,307)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 140 0 140 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(474,90)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 238 0 238 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(474,120)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 238 0 238 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(474,181)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 238 0 238 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(474,211)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 238 0 238 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(474,272)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 238 0 238 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(474,302)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 238 0 238 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(474,360)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 238 0 238 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(474,392)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 238 0 238 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(474,451)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 238 0 238 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(474,481)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 238 0 238 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(474,540)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 238 0 238 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(474,572)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 238 0 238 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(474,629)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 238 0 238 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(474,661)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 238 0 238 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(474,691)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 238 0 238 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(474,750)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 238 0 238 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(474,780)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 238 0 238 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(474,840)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 238 0 238 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(474,871)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 238 0 238 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(474,931)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 238 0 238 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(474,961)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 238 0 238 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(621,661)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 158 0 158 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(621,780)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 158 0 158 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(621,871)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 158 0 158 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(792,90)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(792,122)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(792,181)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(792,211)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(792,272)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(792,302)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(792,346)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(792,376)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(792,421)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(792,451)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(792,496)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(792,526)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(792,584)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(792,616)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(792,647)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(792,689)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(792,721)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(792,780)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(792,810)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(792,871)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(792,901)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1140,90)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1140,122)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1140,152)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1140,183)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1140,211)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1140,241)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1140,302)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1140,332)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1140,362)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1140,392)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1140,451)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1140,481)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1140,512)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1140,542)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1140,600)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1140,631)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1140,661)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1140,691)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 265 0 265 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1409,993)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 425 0 425 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1496,90)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 318 0 318 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1496,122)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 318 0 318 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1496,181)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 318 0 318 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1496,211)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 318 0 318 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1496,241)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 318 0 318 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1496,302)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 318 0 318 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1496,332)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 318 0 318 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1496,391)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 318 0 318 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1496,421)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 318 0 318 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1496,451)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 318 0 318 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1496,481)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 318 0 318 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1496,512)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 318 0 318 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1496,542)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 318 0 318 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1496,600)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 318 0 318 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1496,631)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 318 0 318 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1496,661)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 318 0 318 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1496,691)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 318 0 318 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1496,750)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 318 0 318 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1496,780)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 318 0 318 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1496,810)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 318 0 318 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1496,890)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 318 0 318 34 0 34
+Dialogue: 0,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1496,920)\bord0\shad0\blur3\c&HFBB498&\p1}m 0 0 l 318 0 318 34 0 34
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(128,98)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Nkys
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(128,156)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Mitos
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(128,194)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}KaranlıkPaşa
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(128,233)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Myoupie
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(128,272)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Meowtelli
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(128,311)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Nkys
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(270,156)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Mitos
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(270,194)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}KaranlıkPaşa
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(270,233)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Myoupie
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(270,272)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Meowtelli
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(270,311)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Nkys
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(482,94)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Mitos
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(482,124)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}KaranlıkPaşa
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(482,185)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Myoupie
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(482,215)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Meowtelli
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(482,276)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Nkys
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(482,306)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Mitos
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(482,364)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}KaranlıkPaşa
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(482,396)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Myoupie
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(482,455)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Meowtelli
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(482,485)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Nkys
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(482,544)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Mitos
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(482,576)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}KaranlıkPaşa
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(482,633)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Myoupie
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(482,665)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Meowtelli
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(482,695)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Nkys
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(482,754)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Mitos
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(482,784)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}KaranlıkPaşa
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(482,844)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Myoupie
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(482,875)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Meowtelli
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(482,935)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Nkys
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(482,965)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Mitos
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(629,665)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}KaranlıkPaşa
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(629,784)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Myoupie
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(629,875)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Meowtelli
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(800,94)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Nkys
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(800,126)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Mitos
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(800,185)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}KaranlıkPaşa
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(800,215)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Myoupie
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(800,276)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Meowtelli
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(800,306)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Nkys
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(800,350)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Mitos
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(800,380)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}KaranlıkPaşa
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(800,425)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Myoupie
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(800,455)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Meowtelli
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(800,500)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Nkys
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(800,530)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Mitos
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(800,588)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}KaranlıkPaşa
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(800,620)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Myoupie
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(800,651)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Meowtelli
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(800,693)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Nkys
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(800,725)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Mitos
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(800,784)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}KaranlıkPaşa
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(800,814)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Myoupie
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(800,875)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Meowtelli
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(800,905)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Nkys
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1148,94)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Mitos
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1148,126)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}KaranlıkPaşa
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1148,156)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Myoupie
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1148,187)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Meowtelli
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1148,215)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Nkys
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1148,245)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Mitos
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1148,306)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}KaranlıkPaşa
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1148,336)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Myoupie
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1148,366)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Meowtelli
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1148,396)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Nkys
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1148,455)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Mitos
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1148,485)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}KaranlıkPaşa
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1148,516)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Myoupie
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1148,546)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Meowtelli
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1148,604)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Nkys
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1148,635)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Mitos
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1148,665)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}KaranlıkPaşa
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1148,695)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Myoupie
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1417,997)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Meowtelli
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1504,94)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Nkys
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1504,126)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Mitos
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1504,185)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}KaranlıkPaşa
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1504,215)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Myoupie
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1504,245)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Meowtelli
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1504,306)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Nkys
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1504,336)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Mitos
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1504,395)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}KaranlıkPaşa
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1504,425)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Myoupie
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1504,455)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Meowtelli
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1504,485)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Nkys
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1504,516)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Mitos
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1504,546)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}KaranlıkPaşa
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1504,604)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Myoupie
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1504,635)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Meowtelli
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1504,665)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Nkys
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1504,695)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Mitos
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1504,754)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}KaranlıkPaşa
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1504,784)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Myoupie
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1504,814)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Meowtelli
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1504,894)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Nkys
+Dialogue: 1,0:00:58.23,0:05:00.00,Default,,0,0,0,,{\an7\pos(1504,924)\fnSegoe UI\fs26\b1\bord0\shad0\c&H503C28&}Mitos
